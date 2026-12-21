@@ -160,7 +160,7 @@
           GHSA-grfq-r75j-rw9x and GHSA-h599-m3w5-9m7x; OpenTelemetry 1.67.0 fixes GHSA-ccrj-gw8r-854m.
           Remove each override once the managed Spring Boot version includes the fix.
         -->
-        <tomcat.patch.version>11.0.26</tomcat.patch.version>
+        <tomcat.patch.version>11.0.29</tomcat.patch.version>
         <jackson.patch.version>3.1.7</jackson.patch.version>
         <jackson2.patch.version>2.21.7</jackson2.patch.version>
         <guava.patch.version>33.7.2-jre</guava.patch.version>
